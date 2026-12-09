@@ -1,0 +1,11 @@
+name: Founder decision
+description: A product or technical question that needs the founder's decision
+labels: ["decision-needed"]
+body:
+  - type: textarea
+    id: question
+    attributes: {label: Question}
+    validations: {required: true}
+  - type: textarea
+    id: options
+    attributes: {label: Options and recommendation}

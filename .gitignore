@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+dist/
+coverage/
+*.log
+.DS_Store
+
+# The repository is public (decision D-26). Never publish customer interview
+# records or the founder's original source files. They stay in the shared folder.
+docs/02-customer-discovery/interviews/
+docs/01-product-strategy/source/

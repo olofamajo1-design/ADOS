@@ -1,0 +1,23 @@
+id,participant,question,evidence,type
+E001,ADOS-BO-001,Q1,"Domestic manufacturer sourcing",direct statement
+E002,ADOS-BO-001,Q1,"Imports",direct statement
+E003,ADOS-BO-001,Q1,"Warehouses/collection centres",direct statement
+E004,ADOS-BO-001,Q1,"Direct retailer delivery",direct statement
+E005,ADOS-BO-001,Q1,"Prepayment",direct statement
+E006,ADOS-BO-001,Q1,"Payment on delivery",direct statement
+E007,ADOS-BO-001,Q1,"Credit supply",direct statement
+E008,ADOS-BO-001,Q1,"Terms depend on retailer capacity",direct statement
+E009,ADOS-BO-001,Q2,"Order management is a challenge",direct statement
+E010,ADOS-BO-001,Q2,"WhatsApp, calls, texts, informal channels",direct statement
+E011,ADOS-BO-001,Q2,"Difficulty matching orders and payments",direct statement
+E012,ADOS-BO-001,Q2,"Customers have bank account details",direct statement
+E013,ADOS-BO-001,Q2,"Payment before order",direct statement
+E014,ADOS-BO-001,Q2,"Order before payment",direct statement
+E015,ADOS-BO-001,Q2,"Matching and order identification problems",direct statement
+E016,ADOS-BO-001,Q3,"Available warehouse stock records",direct statement
+E017,ADOS-BO-001,Q3,"Stock in transit monitored",direct statement
+E018,ADOS-BO-001,Q3,"Delivered stock accounted for",direct statement
+E019,ADOS-BO-001,Q3,"Credit stock tracked",direct statement
+E020,ADOS-BO-001,Q3,"Paid stock tracked",direct statement
+E021,ADOS-BO-001,Q3,"Paid but undelivered stock tracked",direct statement
+E022,ADOS-BO-001,Q3,"Records used for calculations",direct statement

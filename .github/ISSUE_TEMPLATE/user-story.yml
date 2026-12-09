@@ -1,0 +1,30 @@
+name: User story
+description: A buildable ADOS user story
+title: "US-FM__-___: "
+labels: ["user-story"]
+body:
+  - type: input
+    id: story
+    attributes: {label: "Story ID and module", placeholder: "US-FM07-003 · FM07 Finance & reconciliation"}
+    validations: {required: true}
+  - type: dropdown
+    id: release
+    attributes: {label: Release, options: ["R1 Foundation", "R2 Match", "R3 Verify", "R4 Manage"]}
+    validations: {required: true}
+  - type: textarea
+    id: narrative
+    attributes: {label: Story, placeholder: "As a <role>, I want <capability> so that <outcome>."}
+    validations: {required: true}
+  - type: textarea
+    id: ac
+    attributes: {label: Acceptance criteria, placeholder: "Given … When … Then …"}
+    validations: {required: true}
+  - type: input
+    id: trace
+    attributes: {label: Traces to, placeholder: "CP-BO-002, E011, H04"}
+  - type: input
+    id: invariants
+    attributes: {label: Invariants touched, placeholder: "INV-05, INV-10"}
+  - type: dropdown
+    id: evidence
+    attributes: {label: Evidence status, options: ["Assumed", "Partly evidenced", "Validated"]}
